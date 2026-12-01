@@ -1,6 +1,6 @@
 # nrp-refactor
 
-Executable run plan (noizu.run-plan/v1) that refactors an existing module, class, or concern without changing behavior: characterization baseline green BEFORE any change (halting intake gate), a frozen target-interface contract with explicit user approval, a shim layer with old and new paths both live, piecewise migration in commits that each pass a changed-line budget check, a full-suite + typecheck + lint integration gate with the shim removed or documented as a permanent seam, and a cutover record plus feature PR toward the base branch.
+Executable run plan (nrp.run-plan/v1) that refactors an existing module, class, or concern without changing behavior: characterization baseline green BEFORE any change (halting intake gate), a frozen target-interface contract with explicit user approval, a shim layer with old and new paths both live, piecewise migration in commits that each pass a changed-line budget check, a full-suite + typecheck + lint integration gate with the shim removed or documented as a permanent seam, and a cutover record plus feature PR toward the base branch.
 
 ## Install
 

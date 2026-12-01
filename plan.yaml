@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-refactor
 title: Safe Refactor — Interface Freeze, Shim, Budgeted Migration, Cutover
 description: >-
@@ -26,7 +26,7 @@ inputs:
     required: true
     dest: run_context.repo_path
   - id: refactor_target
-    ask: "The refactor target — the module, class, file set, or concern to restructure (e.g. 'Noizu.ERP.Orders service module', 'app/lib/orders/**', 'the checkout flow's pricing logic') plus one sentence on what is wrong with it today"
+    ask: "The refactor target — the module, class, file set, or concern to restructure (e.g. 'Orders service module', 'app/lib/orders/**', 'the checkout flow's pricing logic') plus one sentence on what is wrong with it today"
     from: user
     required: true
     dest: run_context.refactor_target

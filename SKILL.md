@@ -1,7 +1,7 @@
 ---
 name: nrp-refactor
 description: >
-  Executable run plan (noizu.run-plan/v1) that refactors an existing module, class, or
+  Executable run plan (nrp.run-plan/v1) that refactors an existing module, class, or
   concern without changing behavior: characterization baseline green BEFORE any change
   (halting intake gate), a frozen target-interface contract with explicit user approval,
   a shim layer with old and new paths both live, piecewise migration in commits that each
@@ -21,7 +21,7 @@ evidence, not intentions: a green baseline before the first change, a user-appro
 interface freeze before the first migration, a per-commit budget check, and a whole-
 build integration gate before cutover.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume.
 
